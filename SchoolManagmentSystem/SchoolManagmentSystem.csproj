@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BB16A113-7638-49E7-BD88-B8E75EA12366}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SchoolManagmentSystem</RootNamespace>
+    <AssemblyName>SchoolManagmentSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Evaluation\frmEvaluation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Evaluation\frmEvaluation.Designer.cs">
+      <DependentUpon>frmEvaluation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Evaluation\frmListEvaluation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Evaluation\frmListEvaluation.Designer.cs">
+      <DependentUpon>frmListEvaluation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMSC\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMSC\frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMSC\frmStatestic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMSC\frmStatestic.Designer.cs">
+      <DependentUpon>frmStatestic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="School Expenses\frmAddupdateSchoolExpenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="School Expenses\frmAddupdateSchoolExpenses.Designer.cs">
+      <DependentUpon>frmAddupdateSchoolExpenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="School Expenses\frmListExpenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="School Expenses\frmListExpenses.Designer.cs">
+      <DependentUpon>frmListExpenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher\frmAddUpdateTeacher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher\frmAddUpdateTeacher.Designer.cs">
+      <DependentUpon>frmAddUpdateTeacher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMSC\frmMoreInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMSC\frmMoreInfo.Designer.cs">
+      <DependentUpon>frmMoreInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="School Subjects\frmAddUpdateSchoolSubject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="School Subjects\frmAddUpdateSchoolSubject.Designer.cs">
+      <DependentUpon>frmAddUpdateSchoolSubject.cs</DependentUpon>
+    </Compile>
+    <Compile Include="School Subjects\frmListSchoolSubject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="School Subjects\frmListSchoolSubject.Designer.cs">
+      <DependentUpon>frmListSchoolSubject.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Students\frmAddUpdateStudents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Students\frmAddUpdateStudents.Designer.cs">
+      <DependentUpon>frmAddUpdateStudents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Students\frmListStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Students\frmListStudent.Designer.cs">
+      <DependentUpon>frmListStudent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Students\frmManagePaymentsStudents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Students\frmManagePaymentsStudents.Designer.cs">
+      <DependentUpon>frmManagePaymentsStudents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher\frmListTeacher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher\frmListTeacher.Designer.cs">
+      <DependentUpon>frmListTeacher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher\frmTeachersSalaries.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher\frmTeachersSalaries.Designer.cs">
+      <DependentUpon>frmTeachersSalaries.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher\frmUpdateTeacherSalary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher\frmUpdateTeacherSalary.Designer.cs">
+      <DependentUpon>frmUpdateTeacherSalary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\frmManageUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\frmManageUsers.Designer.cs">
+      <DependentUpon>frmManageUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Evaluation\frmEvaluation.resx">
+      <DependentUpon>frmEvaluation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Evaluation\frmListEvaluation.resx">
+      <DependentUpon>frmListEvaluation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMSC\frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMSC\frmStatestic.resx">
+      <DependentUpon>frmStatestic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="School Expenses\frmAddupdateSchoolExpenses.resx">
+      <DependentUpon>frmAddupdateSchoolExpenses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="School Expenses\frmListExpenses.resx">
+      <DependentUpon>frmListExpenses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher\frmAddUpdateTeacher.resx">
+      <DependentUpon>frmAddUpdateTeacher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMSC\frmMoreInfo.resx">
+      <DependentUpon>frmMoreInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="School Subjects\frmAddUpdateSchoolSubject.resx">
+      <DependentUpon>frmAddUpdateSchoolSubject.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="School Subjects\frmListSchoolSubject.resx">
+      <DependentUpon>frmListSchoolSubject.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Students\frmAddUpdateStudents.resx">
+      <DependentUpon>frmAddUpdateStudents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Students\frmListStudent.resx">
+      <DependentUpon>frmListStudent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Students\frmManagePaymentsStudents.resx">
+      <DependentUpon>frmManagePaymentsStudents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher\frmListTeacher.resx">
+      <DependentUpon>frmListTeacher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher\frmTeachersSalaries.resx">
+      <DependentUpon>frmTeachersSalaries.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher\frmUpdateTeacherSalary.resx">
+      <DependentUpon>frmUpdateTeacherSalary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\frmManageUsers.resx">
+      <DependentUpon>frmManageUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\clsSchoolBussiness\clsSchoolBussiness.csproj">
+      <Project>{dd5b6042-9ac0-4387-bcd3-f03be251d006}</Project>
+      <Name>clsSchoolBussiness</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\X.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\xx.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\school-building-illustration-vector.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
